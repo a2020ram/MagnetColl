@@ -15802,5 +15802,36 @@
         "id": "1AK98PNd651fImI8OGhs58NrQ_m39runC"
       }
     ]
+  },
+  {
+    "id": "гондурас-3",
+    "name": "Гондурас",
+    "status": "owned",
+    "addedAt": "2026-11-28",
+    "lat": 15.2,
+    "lng": -86.2419,
+    "driveFileId": "181zRQes_HuPUsZZ9d6aQzDtZ35gnSPRk",
+    "resourceKey": "",
+    "localPhotos": [
+      "Гондурас.jpg"
+    ],
+    "continent": "Северная Америка",
+    "country": "Гондурас",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "HN",
+    "coaPath": "/media/coats/north-america/hn/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_Honduras.svg?width=480",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Гондурас.jpg",
+        "id": "181zRQes_HuPUsZZ9d6aQzDtZ35gnSPRk"
+      }
+    ]
   }
 ]
