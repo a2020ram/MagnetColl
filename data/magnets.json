@@ -15658,7 +15658,8 @@
     "driveFileId": "125KaOYMjVhROocXen_WYa8TPc6CdLrlB",
     "resourceKey": "",
     "localPhotos": [
-      "Малайзия.jpg"
+      "Малайзия.jpg",
+      "Малайзия 2.jpg"
     ],
     "continent": "Азия",
     "country": "Малайзия",
@@ -15668,7 +15669,7 @@
     "notes": "",
     "crimea": false,
     "countryCode": "MY",
-    "coaPath": "",
+    "coaPath": "/media/coats/asia/my/coat.png",
     "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_Malaysia.svg?width=480",
     "coaSource": "",
     "coaSourceLabel": "",
@@ -15676,6 +15677,10 @@
       {
         "name": "Малайзия.jpg",
         "id": "125KaOYMjVhROocXen_WYa8TPc6CdLrlB"
+      },
+      {
+        "name": "Малайзия 2.jpg",
+        "id": "1TbumajGQ2YaMReZAHLkM8T2s3FXlKOQy"
       }
     ]
   },
@@ -15720,16 +15725,17 @@
     "driveFileId": "1ZqczmUjslywLqQgScyBIWLJGTf60FrgI",
     "resourceKey": "",
     "localPhotos": [
-      "Фолклендские острова.jpg"
+      "Фолклендские острова.jpg",
+      "Фолклендские острова 2.jpg"
     ],
-    "continent": "Южная Америка",
-    "country": "Фолклендские острова",
+    "continent": "",
+    "country": "",
     "region": "",
     "city": "",
     "coaImageUrl": "",
     "notes": "",
     "crimea": false,
-    "countryCode": "FK",
+    "countryCode": "",
     "coaPath": "",
     "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_the_Falkland_Islands.svg?width=480",
     "coaSource": "",
@@ -15738,6 +15744,10 @@
       {
         "name": "Фолклендские острова.jpg",
         "id": "1ZqczmUjslywLqQgScyBIWLJGTf60FrgI"
+      },
+      {
+        "name": "Фолклендские острова 2.jpg",
+        "id": "1ciA76W9GfEfPekLccS-E4CGnQdOKhb0w"
       }
     ]
   },
@@ -15831,6 +15841,409 @@
       {
         "name": "Гондурас.jpg",
         "id": "181zRQes_HuPUsZZ9d6aQzDtZ35gnSPRk"
+      }
+    ]
+  },
+  {
+    "id": "ливан",
+    "name": "Ливан",
+    "status": "owned",
+    "addedAt": "2026-12-01",
+    "lat": 33.8547,
+    "lng": 35.8623,
+    "driveFileId": "16AElOZbD2gJyOCYrOzHYsKkXW6C3oG6d",
+    "resourceKey": "",
+    "localPhotos": [
+      "Ливан.jpg"
+    ],
+    "continent": "Азия",
+    "country": "Ливан",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "LB",
+    "coaPath": "/media/coats/asia/lb/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_Lebanon.svg?width=480",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Ливан.jpg",
+        "id": "16AElOZbD2gJyOCYrOzHYsKkXW6C3oG6d"
+      }
+    ]
+  },
+  {
+    "id": "оренбургская-область",
+    "name": "Оренбургская область",
+    "status": "owned",
+    "addedAt": "2026-12-01",
+    "lat": 52.02693,
+    "lng": 54.72766,
+    "driveFileId": "1II3L1IDsg7e0oInzN7PLYXurVkjrOuHB",
+    "resourceKey": "",
+    "localPhotos": [
+      "Оренбургская область.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Оренбургская область",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/orenburgskaja-oblast/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Orenburg_Oblast.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Оренбургская область.jpg",
+        "id": "1II3L1IDsg7e0oInzN7PLYXurVkjrOuHB"
+      }
+    ]
+  },
+  {
+    "id": "мир",
+    "name": "Мир",
+    "status": "owned",
+    "addedAt": "2026-12-01",
+    "lat": 53.45374,
+    "lng": 26.46591,
+    "driveFileId": "1tI_iXT_te0UPhl4R08C8OU0zs5FstJJF",
+    "resourceKey": "",
+    "localPhotos": [
+      "Мир.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Беларусь",
+    "region": "",
+    "city": "Мир",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "BY",
+    "coaPath": "",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Mir,_Belarus.png?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Мир.jpg",
+        "id": "1tI_iXT_te0UPhl4R08C8OU0zs5FstJJF"
+      }
+    ]
+  },
+  {
+    "id": "нефтеюганск",
+    "name": "Нефтеюганск",
+    "status": "owned",
+    "addedAt": "2026-12-01",
+    "lat": 61.088255,
+    "lng": 72.616403,
+    "driveFileId": "1T3alXLN2CKthNJTPQDRZOHTg78cAJKIi",
+    "resourceKey": "",
+    "localPhotos": [
+      "Нефтеюганск.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Ханты-Мансийский автономный округ",
+    "city": "Нефтеюганск",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/hanty-mansijskij-avtonomnyj-okrug/gorodskoy-okrug-nefteyugansk/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Nefteyugansk.png?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Нефтеюганск.jpg",
+        "id": "1T3alXLN2CKthNJTPQDRZOHTg78cAJKIi"
+      }
+    ]
+  },
+  {
+    "id": "комсомольск-на-амуре",
+    "name": "Комсомольск-на-Амуре",
+    "status": "owned",
+    "addedAt": "2026-12-01",
+    "lat": 50.54282,
+    "lng": 137.02254,
+    "driveFileId": "1Gmu19cITb9MKsk1QA7gKxU7gRzPI0936",
+    "resourceKey": "",
+    "localPhotos": [
+      "Комсомольск-на-Амуре.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Хабаровский край",
+    "city": "Комсомольск-на-Амуре",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/habarovskij-kraj/komsomolsk-on-amur/coat.geraldika.gif",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Komsomolsk-na-Amure_(Khabarovsk_kray)_(1967).png?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Комсомольск-на-Амуре.jpg",
+        "id": "1Gmu19cITb9MKsk1QA7gKxU7gRzPI0936"
+      }
+    ]
+  },
+  {
+    "id": "рыбинск",
+    "name": "Рыбинск",
+    "status": "owned",
+    "addedAt": "2026-12-01",
+    "lat": 61.524,
+    "lng": 105.3188,
+    "driveFileId": "1o3umVSmgEiTHHa6Cj5Y7B7nYzJG3qP_r",
+    "resourceKey": "",
+    "localPhotos": [
+      "Рыбинск.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "",
+    "city": "Рыбинск",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/jaroslavskaja-oblast/rybinskiy/rybinsk/coat.gif",
+    "coaWiki": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%93%D0%B5%D1%80%D0%B1_%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.png",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Рыбинск.jpg",
+        "id": "1o3umVSmgEiTHHa6Cj5Y7B7nYzJG3qP_r"
+      }
+    ]
+  },
+  {
+    "id": "рыбинск-2",
+    "name": "Рыбинск",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 58.04895,
+    "lng": 38.85589,
+    "driveFileId": "1o3umVSmgEiTHHa6Cj5Y7B7nYzJG3qP_r",
+    "resourceKey": "",
+    "localPhotos": [
+      "Рыбинск.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Ярославская область",
+    "city": "Рыбинск",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/jaroslavskaja-oblast/rybinskiy/rybinsk/coat.gif",
+    "coaWiki": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%93%D0%B5%D1%80%D0%B1_%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.png",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Рыбинск.jpg",
+        "id": "1o3umVSmgEiTHHa6Cj5Y7B7nYzJG3qP_r"
+      }
+    ]
+  },
+  {
+    "id": "банско",
+    "name": "Банско",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 41.83441,
+    "lng": 23.48417,
+    "driveFileId": "1BjkWJVSU4t_P8FKfZfQRs6uK0ppN4PV7",
+    "resourceKey": "",
+    "localPhotos": [
+      "Банско.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Болгария",
+    "region": "",
+    "city": "Банско",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "BG",
+    "coaPath": "/media/coats/europe/bg/blagoevgrad/bansko/coat.jpg",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Banskogerb.jpg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Банско.jpg",
+        "id": "1BjkWJVSU4t_P8FKfZfQRs6uK0ppN4PV7"
+      }
+    ]
+  },
+  {
+    "id": "барнаул",
+    "name": "Барнаул",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 53.34755,
+    "lng": 83.77884,
+    "driveFileId": "1Y7fwMJvg2ivtgQDt2U9Qfh3lg8tml4Ff",
+    "resourceKey": "",
+    "localPhotos": [
+      "Барнаул.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Алтайский край",
+    "city": "Барнаул",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/barnaul-urban-okrug/barnaul/coat.geraldika.jpg",
+    "coaWiki": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:Ceremonial_Coat_of_Arms_of_Barnaul.svg",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Барнаул.jpg",
+        "id": "1Y7fwMJvg2ivtgQDt2U9Qfh3lg8tml4Ff"
+      }
+    ]
+  },
+  {
+    "id": "ухта",
+    "name": "Ухта",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 63.56238,
+    "lng": 53.68424,
+    "driveFileId": "14XRvBg64IsAoYQkBvQpE98qcwnbKjwiW",
+    "resourceKey": "",
+    "localPhotos": [
+      "Ухта.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Республика Коми",
+    "city": "Ухта",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/komi-respublika/ukhta-urban-okrug/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Ukhta.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Ухта.jpg",
+        "id": "14XRvBg64IsAoYQkBvQpE98qcwnbKjwiW"
+      }
+    ]
+  },
+  {
+    "id": "во",
+    "name": "Во",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 46.6357,
+    "lng": 6.53207,
+    "driveFileId": "1VgVjR0v75kR9ZR5ug7QmYscnknjfNaQo",
+    "resourceKey": "",
+    "localPhotos": [
+      "Во.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Швейцария",
+    "region": "Vaud",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "CH",
+    "coaPath": "/media/coats/europe/ch/vaud/coat.geraldika.gif",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Vaud-coat_of_arms.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Во.jpg",
+        "id": "1VgVjR0v75kR9ZR5ug7QmYscnknjfNaQo"
+      }
+    ]
+  },
+  {
+    "id": "таррагона",
+    "name": "Таррагона",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 41.11724,
+    "lng": 1.25461,
+    "driveFileId": "1q92BPS_F8QwBrknsV6Ly55hDpHKhG4CO",
+    "resourceKey": "",
+    "localPhotos": [
+      "Таррагона.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Испания",
+    "region": "",
+    "city": "Таррагона",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "ES",
+    "coaPath": "",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Escudo_de_Catalu%C3%B1a.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Таррагона.jpg",
+        "id": "1q92BPS_F8QwBrknsV6Ly55hDpHKhG4CO"
+      }
+    ]
+  },
+  {
+    "id": "дорогобуж",
+    "name": "Дорогобуж",
+    "status": "owned",
+    "addedAt": "2026-12-02",
+    "lat": 54.91482,
+    "lng": 33.29891,
+    "driveFileId": "1ZpzugE1JFixpKGLZpBJgJuLmDnLVGGLJ",
+    "resourceKey": "",
+    "localPhotos": [
+      "Дорогобуж.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Смоленская область",
+    "city": "Дорогобуж",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/smolenskaja-oblast/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Dorogobuzh_COA_(2000).jpg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Дорогобуж.jpg",
+        "id": "1ZpzugE1JFixpKGLZpBJgJuLmDnLVGGLJ"
       }
     ]
   }
