@@ -16000,37 +16000,6 @@
     ]
   },
   {
-    "id": "рыбинск",
-    "name": "Рыбинск",
-    "status": "owned",
-    "addedAt": "2026-12-01",
-    "lat": 61.524,
-    "lng": 105.3188,
-    "driveFileId": "1o3umVSmgEiTHHa6Cj5Y7B7nYzJG3qP_r",
-    "resourceKey": "",
-    "localPhotos": [
-      "Рыбинск.jpg"
-    ],
-    "continent": "Европа",
-    "country": "Россия",
-    "region": "",
-    "city": "Рыбинск",
-    "coaImageUrl": "",
-    "notes": "",
-    "crimea": false,
-    "countryCode": "RU",
-    "coaPath": "/media/coats/europe/ru/jaroslavskaja-oblast/rybinskiy/rybinsk/coat.gif",
-    "coaWiki": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%93%D0%B5%D1%80%D0%B1_%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.png",
-    "coaSource": "",
-    "coaSourceLabel": "",
-    "drivePhotos": [
-      {
-        "name": "Рыбинск.jpg",
-        "id": "1o3umVSmgEiTHHa6Cj5Y7B7nYzJG3qP_r"
-      }
-    ]
-  },
-  {
     "id": "рыбинск-2",
     "name": "Рыбинск",
     "status": "owned",
