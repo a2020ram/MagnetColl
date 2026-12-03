@@ -16215,5 +16215,36 @@
         "id": "1ZpzugE1JFixpKGLZpBJgJuLmDnLVGGLJ"
       }
     ]
+  },
+  {
+    "id": "афганистан",
+    "name": "Афганистан",
+    "status": "owned",
+    "addedAt": "2026-12-03",
+    "lat": 33.9391,
+    "lng": 67.71,
+    "driveFileId": "1vzJ92ulDx4bojn24uPjc69QubLldz19O",
+    "resourceKey": "",
+    "localPhotos": [
+      "Афганистан.jpg"
+    ],
+    "continent": "Азия",
+    "country": "Афганистан",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "AF",
+    "coaPath": "/media/coats/asia/af/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Arms_of_the_Islamic_Emirate_of_Afghanistan.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Афганистан.jpg",
+        "id": "1vzJ92ulDx4bojn24uPjc69QubLldz19O"
+      }
+    ]
   }
 ]
