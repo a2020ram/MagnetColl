@@ -16246,5 +16246,36 @@
         "id": "1vzJ92ulDx4bojn24uPjc69QubLldz19O"
       }
     ]
+  },
+  {
+    "id": "самарская-область",
+    "name": "Самарская область",
+    "status": "owned",
+    "addedAt": "2026-12-04",
+    "lat": 52.67676,
+    "lng": 50.58737,
+    "driveFileId": "15Byz-iNs3kUUAeNyoI7-CEKjxGzg-1Nc",
+    "resourceKey": "",
+    "localPhotos": [
+      "Самарская область.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Россия",
+    "region": "Самарская область",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "RU",
+    "coaPath": "/media/coats/europe/ru/samarskaja-oblast/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Samara_Oblast.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Самарская область.jpg",
+        "id": "15Byz-iNs3kUUAeNyoI7-CEKjxGzg-1Nc"
+      }
+    ]
   }
 ]
