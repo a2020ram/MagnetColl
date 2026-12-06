@@ -1241,11 +1241,20 @@ def publish_git():
         "-C", str(ROOT),
     ]
     env = git_env()
-    paths = ["data/magnets.json", "data/coat-files.json"]
+    paths = [
+        "data/magnets.json",
+        "data/places.json",
+        "data/coat-files.json",
+        "js/app.js",
+    ]
     subprocess.run(git + ["add", "--"] + paths, check=True, env=env)
     status = subprocess.run(git + ["status", "--porcelain", "--"] + paths, capture_output=True, text=True, check=True, env=env)
     if status.stdout.strip():
-        subprocess.run(git + ["commit", "-m", "Обновить каталог магнитов"], check=True, env=env)
+        subprocess.run(
+            git + ["commit", "-m", "Обновить каталог и страницу магнитов"],
+            check=True,
+            env=env,
+        )
     push = subprocess.run(git + ["push"], capture_output=True, text=True, env=env)
     if push.returncode != 0:
         detail = (push.stderr or push.stdout or "").strip()

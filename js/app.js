@@ -496,9 +496,12 @@
     const scroll = els.list.scrollTop;
     const magnets = sortMagnets(listedMagnets());
     const gaps = els.status.value === "owned" ? [] : missingPlaces().filter(matchesQuery);
+    const missingCount = missingPlaces().length;
+    const countryTotal = (state.places || []).length;
     els.count.textContent = "есть " + state.items.filter(function (item) {
       return normStatus(item) !== "missing";
-    }).length + " · нет " + missingPlaces().length;
+    }).length + " · нет " + missingCount +
+      (countryTotal ? " из " + countryTotal : "");
     if (els.view.value === "tree") renderTree(magnets, gaps);
     else renderFlat(els.status.value === "missing" ? sortMagnets(gaps.concat(magnets)) : magnets);
     syncMarkers(magnets.filter(function (item) { return normStatus(item) !== "missing"; }));
