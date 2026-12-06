@@ -14731,7 +14731,7 @@
       "Эсватини.jpg"
     ],
     "continent": "Африка",
-    "country": "Свазиленд",
+    "country": "Эсватини",
     "region": "",
     "city": "",
     "coaImageUrl": "",
@@ -15526,7 +15526,7 @@
   },
   {
     "id": "сейшелы",
-    "name": "Сейшелы",
+    "name": "Сейшельские острова",
     "status": "owned",
     "addedAt": "2026-11-24",
     "lat": -4.6796,
@@ -15544,7 +15544,7 @@
     "notes": "",
     "crimea": false,
     "countryCode": "SC",
-    "coaPath": "",
+    "coaPath": "/media/coats/africa/sc/coat.png",
     "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_Seychelles.svg?width=480",
     "coaSource": "",
     "coaSourceLabel": "",
