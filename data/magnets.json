@@ -16412,37 +16412,6 @@
     "name": "Медельин",
     "status": "owned",
     "addedAt": "2026-12-08",
-    "lat": 40.4637,
-    "lng": -3.7492,
-    "driveFileId": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_",
-    "resourceKey": "",
-    "localPhotos": [
-      "Медельин.jpg"
-    ],
-    "continent": "Европа",
-    "country": "Испания",
-    "region": "",
-    "city": "Медельин",
-    "coaImageUrl": "",
-    "notes": "Ошибка на магните- это не Колумбийский Медельин, а испанский, причём герб действовал до 1992",
-    "crimea": false,
-    "countryCode": "ES",
-    "coaPath": "",
-    "coaWiki": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Escudo_de_Medellin_Antiguo.svg",
-    "coaSource": "",
-    "coaSourceLabel": "",
-    "drivePhotos": [
-      {
-        "name": "Медельин.jpg",
-        "id": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_"
-      }
-    ]
-  },
-  {
-    "id": "медельин-2",
-    "name": "Медельин",
-    "status": "owned",
-    "addedAt": "2026-12-08",
     "lat": 38.9631,
     "lng": -5.9575,
     "driveFileId": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_",

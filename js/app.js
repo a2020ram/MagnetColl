@@ -212,6 +212,9 @@
       return "https://commons.wikimedia.org/wiki/Special:FilePath/" +
         file.split("/").map(encodeURIComponent).join("/");
     }
+    if (/^https?:\/\/upload\.wikimedia\.org\//i.test(raw)) {
+      return raw.split("#")[0];
+    }
     if (/wikipedia\.org|wikimedia\.org/i.test(raw)) return "";
     return raw;
   }
