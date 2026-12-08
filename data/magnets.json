@@ -8319,10 +8319,11 @@
     "addedAt": "",
     "lat": 33.8869,
     "lng": 9.5375,
-    "driveFileId": "0B4sMW1qgoxAndGJGSDUxZ2hoelE",
+    "driveFileId": "1ISMzYQM00Nh9jMEYuf_RrqKZgJg-4bcc",
     "resourceKey": "0-GZZOASt7pO2NagACOEPLxQ",
     "localPhotos": [
-      "tunisia.jpg"
+      "tunisia.jpg",
+      "Тунис.jpg"
     ],
     "continent": "Африка",
     "country": "Тунис",
@@ -8337,7 +8338,11 @@
     "drivePhotos": [
       {
         "name": "tunisia.jpg",
-        "id": "0B4sMW1qgoxAndGJGSDUxZ2hoelE",
+        "id": "0B4sMW1qgoxAndGJGSDUxZ2hoelE"
+      },
+      {
+        "name": "Тунис.jpg",
+        "id": "1ISMzYQM00Nh9jMEYuf_RrqKZgJg-4bcc",
         "resourceKey": "0-GZZOASt7pO2NagACOEPLxQ"
       }
     ],
@@ -16275,6 +16280,254 @@
       {
         "name": "Самарская область.jpg",
         "id": "15Byz-iNs3kUUAeNyoI7-CEKjxGzg-1Nc"
+      }
+    ]
+  },
+  {
+    "id": "норвегия",
+    "name": "Норвегия",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 60.472,
+    "lng": 8.4689,
+    "driveFileId": "1PioEAlhtqlIgvE-DYGkrtq4DlqIy6FxT",
+    "resourceKey": "",
+    "localPhotos": [
+      "Норвегия.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Норвегия",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "NO",
+    "coaPath": "/media/coats/europe/no/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Norway.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Норвегия.jpg",
+        "id": "1PioEAlhtqlIgvE-DYGkrtq4DlqIy6FxT"
+      }
+    ]
+  },
+  {
+    "id": "алжир-2",
+    "name": "Алжир",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 36.77293,
+    "lng": 3.05884,
+    "driveFileId": "1vYeDNKFZafo5vLJfcgYz21aXQx3wKGwL",
+    "resourceKey": "",
+    "localPhotos": [
+      "Алжир 2.jpg"
+    ],
+    "continent": "Африка",
+    "country": "Алжир",
+    "region": "",
+    "city": "Алжир",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "DZ",
+    "coaPath": "",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Algiers.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Алжир 2.jpg",
+        "id": "1vYeDNKFZafo5vLJfcgYz21aXQx3wKGwL"
+      }
+    ]
+  },
+  {
+    "id": "швеция",
+    "name": "Швеция",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 60.1282,
+    "lng": 18.6435,
+    "driveFileId": "1WhccKU-OSr5ThNN9OiSpfI560dtcQONj",
+    "resourceKey": "",
+    "localPhotos": [
+      "Швеция.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Швеция",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "SE",
+    "coaPath": "/media/coats/europe/se/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_Sweden.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Швеция.jpg",
+        "id": "1WhccKU-OSr5ThNN9OiSpfI560dtcQONj"
+      }
+    ]
+  },
+  {
+    "id": "богота",
+    "name": "Богота",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 4.65338,
+    "lng": -74.08363,
+    "driveFileId": "1zSe2JfEzWbWo3xG7Q4BJlVZBDbBkJ2ob",
+    "resourceKey": "",
+    "localPhotos": [
+      "Богота.jpg"
+    ],
+    "continent": "Южная Америка",
+    "country": "Колумбия",
+    "region": "",
+    "city": "Богота",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "CO",
+    "coaPath": "",
+    "coaWiki": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Bogot%C3%A1#/media/File:Coat_of_Arms_of_Bogota.svg",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Богота.jpg",
+        "id": "1zSe2JfEzWbWo3xG7Q4BJlVZBDbBkJ2ob"
+      }
+    ]
+  },
+  {
+    "id": "медельин",
+    "name": "Медельин",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 40.4637,
+    "lng": -3.7492,
+    "driveFileId": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_",
+    "resourceKey": "",
+    "localPhotos": [
+      "Медельин.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Испания",
+    "region": "",
+    "city": "Медельин",
+    "coaImageUrl": "",
+    "notes": "Ошибка на магните- это не Колумбийский Медельин, а испанский, причём герб действовал до 1992",
+    "crimea": false,
+    "countryCode": "ES",
+    "coaPath": "",
+    "coaWiki": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Escudo_de_Medellin_Antiguo.svg",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Медельин.jpg",
+        "id": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_"
+      }
+    ]
+  },
+  {
+    "id": "медельин-2",
+    "name": "Медельин",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 38.9631,
+    "lng": -5.9575,
+    "driveFileId": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_",
+    "resourceKey": "",
+    "localPhotos": [
+      "Медельин.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Испания",
+    "region": "",
+    "city": "Медельин",
+    "coaImageUrl": "",
+    "notes": "Ошибка на магните- это не Колумбийский Медельин, а испанский, причём герб действовал до 1992",
+    "crimea": false,
+    "countryCode": "ES",
+    "coaPath": "",
+    "coaWiki": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Escudo_de_Medellin_Antiguo.svg",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Медельин.jpg",
+        "id": "1BrM8X9Gcy69X2fzKAhnP-Ae9i5Bwpb1_"
+      }
+    ]
+  },
+  {
+    "id": "таджикистан",
+    "name": "Таджикистан",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 38.861,
+    "lng": 71.2761,
+    "driveFileId": "1HzWJQCRPai7rb6ajzKPuKROWUWqM8_j-",
+    "resourceKey": "",
+    "localPhotos": [
+      "Таджикистан.jpg"
+    ],
+    "continent": "Азия",
+    "country": "Таджикистан",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "TJ",
+    "coaPath": "/media/coats/asia/tj/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Emblem_of_Tajikistan_(2).svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Таджикистан.jpg",
+        "id": "1HzWJQCRPai7rb6ajzKPuKROWUWqM8_j-"
+      }
+    ]
+  },
+  {
+    "id": "курдистан",
+    "name": "Курдистан",
+    "status": "owned",
+    "addedAt": "2026-12-08",
+    "lat": 36.183333,
+    "lng": 44.0,
+    "driveFileId": "1KNEkWX90XNaxNaKWRIT48SSxXIJlR7jX",
+    "resourceKey": "",
+    "localPhotos": [
+      "Курдистан.jpg"
+    ],
+    "continent": "Азия",
+    "country": "Ирак",
+    "region": "Herêm-î Kurdistan",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "IQ",
+    "coaPath": "",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Kurdistan_Regional_Government.svg",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Курдистан.jpg",
+        "id": "1KNEkWX90XNaxNaKWRIT48SSxXIJlR7jX"
       }
     ]
   }
