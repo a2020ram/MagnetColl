@@ -9145,7 +9145,7 @@
     "continent": "Азия",
     "country": "Китай",
     "region": "Шаньдун",
-    "city": "Цзинань",
+    "city": "",
     "coaImageUrl": "",
     "notes": "",
     "crimea": false,
@@ -9158,7 +9158,8 @@
         "id": "12OMTITXM2QMTfr57dm-xv9m-qtJrhVQp"
       }
     ],
-    "coaSource": ""
+    "coaSource": "",
+    "coaSourceLabel": ""
   },
   {
     "id": "дружинино",
