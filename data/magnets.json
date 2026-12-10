@@ -16500,5 +16500,129 @@
         "id": "1KNEkWX90XNaxNaKWRIT48SSxXIJlR7jX"
       }
     ]
+  },
+  {
+    "id": "лос-анджелес",
+    "name": "Лос-Анджелес",
+    "status": "owned",
+    "addedAt": "2026-12-10",
+    "lat": 34.05369,
+    "lng": -118.24277,
+    "driveFileId": "1W_lJqsMIo-ofIlwuFwBbq1hHYrOP0Y8l",
+    "resourceKey": "",
+    "localPhotos": [
+      "Лос-Анджелес.jpg"
+    ],
+    "continent": "Северная Америка",
+    "country": "Соединённые Штаты Америки",
+    "region": "California",
+    "city": "Лос-Анджелес",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "US",
+    "coaPath": "/media/coats/north-america/us/california/coat.svg",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Seal_of_Los_Angeles.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Лос-Анджелес.jpg",
+        "id": "1W_lJqsMIo-ofIlwuFwBbq1hHYrOP0Y8l"
+      }
+    ]
+  },
+  {
+    "id": "округ-лос-анджелес",
+    "name": "округ Лос-Анджелес",
+    "status": "owned",
+    "addedAt": "2026-12-10",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "driveFileId": "1aROp9NMq_i6M16AVQ6TjnoqcO0QHeuNX",
+    "resourceKey": "",
+    "localPhotos": [
+      "округ Лос-Анджелес.jpg"
+    ],
+    "continent": "Северная Америка",
+    "country": "Соединённые Штаты Америки",
+    "region": "California",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "US",
+    "coaPath": "/media/coats/north-america/us/california/coat.svg",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Seal_of_Los_Angeles_County,_California.svg",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "округ Лос-Анджелес.jpg",
+        "id": "1aROp9NMq_i6M16AVQ6TjnoqcO0QHeuNX"
+      }
+    ]
+  },
+  {
+    "id": "sarawak",
+    "name": "Sarawak",
+    "status": "owned",
+    "addedAt": "2026-12-10",
+    "lat": 2.50239,
+    "lng": 112.95473,
+    "driveFileId": "1AOKh6dJu0kMJ73Pm5B-J_uTHd_0d8-Le",
+    "resourceKey": "",
+    "localPhotos": [
+      "Sarawak.jpg"
+    ],
+    "continent": "Азия",
+    "country": "Малайзия",
+    "region": "Sarawak",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "MY",
+    "coaPath": "/media/coats/asia/my/sarawak/coat.svg",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Sarawak.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Sarawak.jpg",
+        "id": "1AOKh6dJu0kMJ73Pm5B-J_uTHd_0d8-Le"
+      }
+    ]
+  },
+  {
+    "id": "исландия",
+    "name": "Исландия",
+    "status": "owned",
+    "addedAt": "2026-12-10",
+    "lat": 64.9631,
+    "lng": -19.0208,
+    "driveFileId": "1l9lkqVihWw7W1jcm2Gy9KO74QFzMu2hs",
+    "resourceKey": "",
+    "localPhotos": [
+      "Исландия.jpg"
+    ],
+    "continent": "Европа",
+    "country": "Исландия",
+    "region": "",
+    "city": "",
+    "coaImageUrl": "",
+    "notes": "",
+    "crimea": false,
+    "countryCode": "IS",
+    "coaPath": "/media/coats/europe/is/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Iceland.svg?uselang=ru",
+    "coaSource": "",
+    "coaSourceLabel": "",
+    "drivePhotos": [
+      {
+        "name": "Исландия.jpg",
+        "id": "1l9lkqVihWw7W1jcm2Gy9KO74QFzMu2hs"
+      }
+    ]
   }
 ]
