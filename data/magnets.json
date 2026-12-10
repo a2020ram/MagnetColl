@@ -8174,7 +8174,8 @@
     "driveFileId": "1GMENoZFBTnZnEVHNe3PTJjAzZvn0o39B",
     "resourceKey": "",
     "localPhotos": [
-      "Sweden.jpg"
+      "Sweden.jpg",
+      "Швеция.jpg"
     ],
     "continent": "Европа",
     "country": "Швеция",
@@ -8185,13 +8186,19 @@
     "crimea": false,
     "countryCode": "SE",
     "coaPath": "/media/coats/europe/se/coat.png",
-    "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_coat_of_arms_of_Sweden.svg?width=480",
+    "coaWiki": "https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_Sweden.svg?uselang=ru",
     "drivePhotos": [
       {
         "name": "Sweden.jpg",
         "id": "1GMENoZFBTnZnEVHNe3PTJjAzZvn0o39B"
+      },
+      {
+        "name": "Швеция.jpg",
+        "id": "1WhccKU-OSr5ThNN9OiSpfI560dtcQONj"
       }
-    ]
+    ],
+    "coaSource": "",
+    "coaSourceLabel": ""
   },
   {
     "id": "switzerland",
@@ -13622,15 +13629,15 @@
     "localPhotos": [
       "Гуам.jpg"
     ],
-    "continent": "Северная Америка",
-    "country": "Соединённые Штаты Америки",
-    "region": "Гуам",
+    "continent": "Океания",
+    "country": "Гуам",
+    "region": "",
     "city": "",
     "coaImageUrl": "",
     "notes": "",
     "crimea": false,
-    "countryCode": "US",
-    "coaPath": "",
+    "countryCode": "GU",
+    "coaPath": "/media/coats/oceania/gu/coat.png",
     "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_Guam.svg?width=480",
     "coaSource": "",
     "coaSourceLabel": "",
@@ -14273,15 +14280,15 @@
     "localPhotos": [
       "Северные Марианские острова.jpg"
     ],
-    "continent": "Северная Америка",
-    "country": "Соединённые Штаты Америки",
-    "region": "Северные Марианские острова",
+    "continent": "Океания",
+    "country": "Северные Марианские острова",
+    "region": "",
     "city": "",
     "coaImageUrl": "",
     "notes": "",
     "crimea": false,
-    "countryCode": "US",
-    "coaPath": "",
+    "countryCode": "MP",
+    "coaPath": "/media/coats/oceania/mp/coat.png",
     "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_the_Northern_Mariana_Islands.svg?width=480",
     "coaSource": "",
     "coaSourceLabel": "",
@@ -14491,15 +14498,15 @@
       "Ниуэ.jpg"
     ],
     "continent": "Океания",
-    "country": "Новая Зеландия",
+    "country": "Ниуэ",
     "region": "",
     "city": "",
     "coaImageUrl": "",
     "notes": "",
     "crimea": false,
-    "countryCode": "NZ",
-    "coaPath": "/media/coats/oceania/nz/coat.png",
-    "coaWiki": "https://commons.wikimedia.org/wiki/File:Public_Seal_of_Niue_(1974%E2%80%932021).svg?uselang=ru",
+    "countryCode": "NU",
+    "coaPath": "/media/coats/oceania/nu/coat.png",
+    "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_Niue.svg?width=480",
     "coaSource": "",
     "coaSourceLabel": "",
     "drivePhotos": [
@@ -15734,15 +15741,15 @@
       "Фолклендские острова.jpg",
       "Фолклендские острова 2.jpg"
     ],
-    "continent": "",
-    "country": "",
+    "continent": "Южная Америка",
+    "country": "Фолклендские острова",
     "region": "",
     "city": "",
     "coaImageUrl": "",
     "notes": "",
     "crimea": false,
-    "countryCode": "",
-    "coaPath": "",
+    "countryCode": "FK",
+    "coaPath": "/media/coats/south-america/fk/coat.png",
     "coaWiki": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat_of_arms_of_the_Falkland_Islands.svg?width=480",
     "coaSource": "",
     "coaSourceLabel": "",
@@ -16343,37 +16350,6 @@
       {
         "name": "Алжир 2.jpg",
         "id": "1vYeDNKFZafo5vLJfcgYz21aXQx3wKGwL"
-      }
-    ]
-  },
-  {
-    "id": "швеция",
-    "name": "Швеция",
-    "status": "owned",
-    "addedAt": "2026-12-08",
-    "lat": 60.1282,
-    "lng": 18.6435,
-    "driveFileId": "1WhccKU-OSr5ThNN9OiSpfI560dtcQONj",
-    "resourceKey": "",
-    "localPhotos": [
-      "Швеция.jpg"
-    ],
-    "continent": "Европа",
-    "country": "Швеция",
-    "region": "",
-    "city": "",
-    "coaImageUrl": "",
-    "notes": "",
-    "crimea": false,
-    "countryCode": "SE",
-    "coaPath": "/media/coats/europe/se/coat.png",
-    "coaWiki": "https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_Sweden.svg?uselang=ru",
-    "coaSource": "",
-    "coaSourceLabel": "",
-    "drivePhotos": [
-      {
-        "name": "Швеция.jpg",
-        "id": "1WhccKU-OSr5ThNN9OiSpfI560dtcQONj"
       }
     ]
   },
